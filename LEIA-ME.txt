@@ -1,29 +1,21 @@
-VYTRON CITY — PROTÓTIPO 0.3
+VYTRON CITY — PACOTE DE ATUALIZAÇÃO 0.4
 
-Este pacote reúne elementos dos dois protótipos HILL HEISEN (Web 3D e Celular 0.1), renomeados e combinados em uma demonstração única.
+O pacote contém:
+- index.html: tela do jogo com botão FINALIZAR.
+- finish-button.js: comportamento do botão.
+- LEIA-ME.txt: estas instruções.
 
-O que funciona nesta versão:
-- cenário 3D procedural com ruas, prédios, árvores, praia, ilha e comunidade;
-- personagem provisório aprimorado em terceira pessoa, com rosto, cabelo, roupa e animação simples de caminhada;
-- movimento por teclado e joystick na tela;
-- câmera girada por arrasto/toque;
-- pulo;
-- carro demonstrativo que pode ser dirigido quando o personagem está perto.
-- palmeiras na orla e postes de iluminação decorativos;
-pontos de interesse visuais: hospital, delegacia, oficina, posto e concessionária.
+ATENÇÃO: para preservar o mapa 3D já existente, este pacote usa os arquivos
+main.js e style.css que já estão na raiz do seu repositório. Não os apague.
 
-Como testar:
-1. Extraia o ZIP.
-2. Publique a pasta em um host estático HTTPS (GitHub Pages, Netlify ou Cloudflare Pages).
-3. Abra o link pelo Chrome no celular.
-4. No celular, use o joystick, arraste a tela para olhar e use os botões PULAR/ENTRAR NO CARRO.
-5. No computador, use WASD ou setas, arraste o mouse e pressione Espaço para pular.
+INSTALAÇÃO EM UMA ÚNICA OPERAÇÃO:
+1. Abra https://github.com/kikookikoo324-pixel/vytron-city
+2. Entre na raiz do repositório e use Add file > Upload files.
+3. Arraste os arquivos index.html e finish-button.js deste ZIP.
+4. Confirme a substituição de index.html, adicione finish-button.js e faça Commit changes.
 
-Importante:
-- Este é um protótipo explorável, não o jogo completo nem um vídeo.
-- Three.js é carregado por CDN; precisa de internet.
-- Os modelos são formas provisórias. Multiplayer, contas, salvamento, empregos, economia, interiores, física avançada, veículos completos e servidor ainda não estão implementados.
-- O mapa e os locais são originais e inspirados em cidades brasileiras; não foram extraídos de RIOS RISE.
+Depois abra:
+https://kikookikoo324-pixel.github.io/vytron-city/
 
-
-ATUALIZAÇÃO 0.3: melhorias visuais no personagem, iluminação e acabamento de renderização, palmeiras na orla, postes decorativos e detalhes do veículo. Continua sendo um protótipo; os recursos online/multiplayer e sistemas completos ainda não existem.
+O botão marca uma atividade demonstrativa como finalizada. Ainda não é um sistema
+completo de missões, recompensas ou salvamento. O jogo continua sendo um protótipo.
