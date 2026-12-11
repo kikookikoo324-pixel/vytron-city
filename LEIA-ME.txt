@@ -1,15 +1,16 @@
-VYTRON CITY — PROTÓTIPO 0.2
+VYTRON CITY — PROTÓTIPO 0.3
 
 Este pacote reúne elementos dos dois protótipos HILL HEISEN (Web 3D e Celular 0.1), renomeados e combinados em uma demonstração única.
 
 O que funciona nesta versão:
 - cenário 3D procedural com ruas, prédios, árvores, praia, ilha e comunidade;
-- personagem provisório em terceira pessoa;
+- personagem provisório aprimorado em terceira pessoa, com rosto, cabelo, roupa e animação simples de caminhada;
 - movimento por teclado e joystick na tela;
 - câmera girada por arrasto/toque;
 - pulo;
 - carro demonstrativo que pode ser dirigido quando o personagem está perto.
-- pontos de interesse visuais: hospital, delegacia, oficina, posto e concessionária.
+- palmeiras na orla e postes de iluminação decorativos;
+pontos de interesse visuais: hospital, delegacia, oficina, posto e concessionária.
 
 Como testar:
 1. Extraia o ZIP.
@@ -23,3 +24,6 @@ Importante:
 - Three.js é carregado por CDN; precisa de internet.
 - Os modelos são formas provisórias. Multiplayer, contas, salvamento, empregos, economia, interiores, física avançada, veículos completos e servidor ainda não estão implementados.
 - O mapa e os locais são originais e inspirados em cidades brasileiras; não foram extraídos de RIOS RISE.
+
+
+ATUALIZAÇÃO 0.3: melhorias visuais no personagem, iluminação e acabamento de renderização, palmeiras na orla, postes decorativos e detalhes do veículo. Continua sendo um protótipo; os recursos online/multiplayer e sistemas completos ainda não existem.
