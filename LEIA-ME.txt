@@ -1,21 +1,34 @@
-VYTRON CITY — PACOTE DE ATUALIZAÇÃO 0.4
+VYTRON CITY — PACOTE COMPLETO DO PROTÓTIPO 0.5
 
-O pacote contém:
-- index.html: tela do jogo com botão FINALIZAR.
-- finish-button.js: comportamento do botão.
-- LEIA-ME.txt: estas instruções.
+ESTE PACOTE
+Inclui todos os arquivos necessários para substituir a versão web atual do protótipo:
+- index.html
+- main.js
+- style.css
+- finish-button.js
+- mission.js
 
-ATENÇÃO: para preservar o mapa 3D já existente, este pacote usa os arquivos
-main.js e style.css que já estão na raiz do seu repositório. Não os apague.
+RECURSOS PRESENTES
+- Cidade 3D procedural e exploração a pé.
+- Controles por teclado e joystick touchscreen.
+- Câmera por arrasto e pulo.
+- Carro demonstrativo dirigível.
+- Painel MISSÕES.
+- Missão demonstrativa de entrega ao Hospital, com distância, conclusão e recompensa fictícia.
+- Botão FINALIZAR para a atividade demonstrativa anterior.
 
-INSTALAÇÃO EM UMA ÚNICA OPERAÇÃO:
-1. Abra https://github.com/kikookikoo324-pixel/vytron-city
-2. Entre na raiz do repositório e use Add file > Upload files.
-3. Arraste os arquivos index.html e finish-button.js deste ZIP.
-4. Confirme a substituição de index.html, adicione finish-button.js e faça Commit changes.
+LIMITES IMPORTANTES
+Esta é uma versão de protótipo. O dinheiro é fictício e não fica salvo após atualizar a página.
+Não inclui multiplayer, contas, servidor online, salvamento em nuvem, interiores funcionais ou sistemas completos de emprego/economia.
+O Three.js é carregado por CDN; o jogo precisa de conexão com a internet para carregar a biblioteca.
 
-Depois abra:
-https://kikookikoo324-pixel.github.io/vytron-city/
+COMO INSTALAR
+1. Extraia este ZIP no celular.
+2. Abra o repositório https://github.com/kikookikoo324-pixel/vytron-city
+3. Use Add file > Upload files.
+4. Envie os CINCO arquivos listados acima para a raiz do repositório.
+5. Confirme a substituição dos arquivos existentes e faça Commit changes.
+6. Abra https://kikookikoo324-pixel.github.io/vytron-city/ e atualize a página.
 
-O botão marca uma atividade demonstrativa como finalizada. Ainda não é um sistema
-completo de missões, recompensas ou salvamento. O jogo continua sendo um protótipo.
+IMPORTANTE
+Envie os cinco arquivos juntos. Não apague nenhum deles.
